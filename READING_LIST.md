@@ -32,6 +32,10 @@ Eventually read/replicate 3 papers (from career bot) + deep learning
 
 ## Notes
 
+### M-5h ARENA Chapter 0: Fundamentals (no link)
+
+Completed all tensor exercises and most reading in ARENA chapter 0. Exercises are [this notebook](./001-ARENA-exercises/).
+
 ### M-30m 80,000h Career Bot (no link)
 
 - Skip the BlueDot courses, I've done enough strategy reading
