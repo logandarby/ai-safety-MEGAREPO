@@ -1,24 +1,25 @@
 # Reading list
 
-[ THIS DOCUMENT IS NOT AI GENERATED ]
+> [!NOTE]
+> THIS DOCUMENT IS NOT AI GENERATED
 
 Two pieces of important career advice regarding AI safety are this:
 
 1. Before you can effectively contribute, you must read 100h. Then, you can pick a neglected area, and build the skills necessary to contribute.
 2. Half of what you read must be what everyone reads. The other half must be what **no-one reads**.
 
-Neither of these are hard rules, but their overall spirit is reflected here (not necessarily adhering to the numbers themselves).
+Neither of these are hard rules, and I will not be following the numbers exactly, but the overall spirit of these rules will be reflected here.
 
 This is a public document of what I've read, and my notes/thoughts on each. It serves a couple purposes
 - A public document of all the knowledge I've consumed, and engaged critically with (hello recruiters!)
-- An estimate of how many hours I've spent, and how much mainstream vs off-base reading, so I can have some data to analyze and improve off of
+- An estimate of how many hours I've spent, and how much mainstream vs off-base vs academic reading I've done, so I can have some data to analyze and improve off of.
 - A single, centralized document containing all my thoughts, so I may extract large high-level connections between disparate documents (perhaps with LLMs)
 
 
 ## Entry Format
 
 Most recent notes are first. Each title is a link that begins with a code: `T-XXh`, `T-XXm` or `T-?`
-- `T` is either `O` or `M`, meaning off-base or mainstream reading
+- `T` is either `O`, `M` or `A`, meaning off-base, mainstream, or academic reading
 - `XX` is a decimal number of the amount of hours/minutes I spent engaging with it, or `?` if I don't know.
 - If there's no link to give, end the title with `(no link)`.
 
@@ -26,7 +27,7 @@ Most recent notes are first. Each title is a link that begins with a code: `T-XX
 
 ## Next Steps
 
-ARENA Chapter 0, Minimal Training Loop, Update ARENA answers, apply.
+ARENA Chapter 0, Minimal Training Loop, backprop, maybe replication. Update ARENA answers, apply.
 Eventually read https://coefficientgiving.org/tailwind/initiatives/
 Eventually read/replicate 3 papers (from career bot) + deep learning
 
@@ -103,13 +104,13 @@ Further notes
 
 ### M-30m [The turbulent AI era is here. The choices we make now are critical.](https://www.gatesnotes.com/a-turbulent-ai-era-and-critical-choices-to-make)
 
-An alright introduction to the concept of AI safety from the perspective of Bill Gates, and some directions he proposes for how AI might be important to the future. Mostly nothing I haven't already seen, but I like how the tone gently introduces existential risks to broad, non-technical audiences. I also appreciate the insight into automation of physical labour due to dexterous robots, which is something I never considered.
+An alright introduction to the concept of AI safety from the perspective of Bill Gates, and some directions he proposes for how AI might be important to the future. Pretty fence sitting and centrist. Clearly written for a general audience, and doesn't really talk about the risks of ASI. Very biased-- Gates is financially involved in the development in AI, and I think Gates goal is he wants the average worker to come out thinking that AI could be a benefit to them in everyday work, despite the existential risks. High likelihood he just wants to make money with AI despite the risks, and this is part of his (nuanced, but still) propaganda for the general public. However, I do like how the tone gently introduces existential risks to broad, non-technical audiences. I also appreciate the insight into automation of physical labour due to dexterous robots, and the applications of AI to agriculture, which are both something I never considered.
 
 - Bill Gates acknowledges the archetypical AI-risks that have been talked about, from existential, to humanitarian. The rationalist community rightfully focuses on existential risks, but for the general public, humanitarian risks such as decreasing quality of education, or increasing unemployment are probably more realistic arguments to ease people into the area of AI safety. I remember hearing arguments about existential risks not too long ago, and they were so fantastical I never took them seriously. Only after considering more grounded risks was I able to ease into taking AI doomers more seriously.
 - Some areas Bill Gates sees as opportunities for AI to vastly improve QoL:
   - Education: we finally have digital Aristotle, so long as we wield it with caution
   - Healthcare: taking the burden off doctors to diagnose
-  - Agriculture: A surprise one. If farmers have access to large data aggregators that can predict weather, economic conditions, etc., they can increase yields. 
+  - Agriculture: A surprise one. If farmers have access to large data aggregators that can predict weather, economic conditions, etc., they can increase yields. I think Gates is just extra financially involved in this area (super rice?) as well as in the AI space, so I would take this one with an extra grain of salt.
   - Navigating Bureaucracy: AI will empower families to navigate large swaths of paperwork more effectively, to get what they need out of institutions. He gives the example of government safety net applications, which are traditionally very hard and emotionally laborious to apply for.
 - Some areas he warns about:
   - Children's social skills, degrading education, concentration of power, subversion of democracy, mass job automation
@@ -120,9 +121,9 @@ An alright introduction to the concept of AI safety from the perspective of Bill
   
 ### O-01h [MAGNIFICA HUMANITAS: ON SAFEGUARDING THE HUMAN PERSON IN THE TIME OF ARTIFICIAL INTELLIGENCE](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html#_ftn209)
 
-Genuinely one of the most fascinating articles I've read on the topic of AI so far. Pope Leo XIV's thoughts and arguments on AI. While it is rooted in certain axioms of Catholic theology (that creation is good, because God is the ultimate good, existence is intrinsically valuable, human nature is essentially relational, etc.), the arguments don't read as alienating to non-Catholic audiences. Very well researched, and covers topics as broad as a look at data extraction as digital colonialism, to critiques of transhumanism, eventually summarized in a spiritual programme. Stands in stark contrast to the tone of Rationalists, although it espouses some of the same ideals. My favourite thing about it is how much it ground the issue of AI. The biggest critique of the Rationalist and EA movements are that they are biased to focus on things that are easy to measure and rationalize about, and in the process they miss out on exploring some of the more potent parts of the human condition. A basic example: EA in its purest form aims to help the most people for the smallest cost. In it's purest form, this ignores quality of life, the well being of yourself and your immediate social circle, your self-worth, your sense of purpose, and many things that are very much important in most peoples' lives. Ignoring these things are a mistake, and will be necessary to look at to develop AI in a way that fully benefits humanity. This article relishes in these gaps-- every argument is intrinsically human-centered, all stemming from the axiom that human existence is intrinsically good. My first read was a skim, but I will be going over this article in further detail later, because many of its values are worth a closer look to morally guide the development of AI.
+Genuinely one of the most fascinating articles I've read on the topic of AI so far. Pope Leo XIV's thoughts and arguments on AI. While it is rooted in certain axioms of Catholic theology (that creation is good, because God is the ultimate good, existence is intrinsically valuable, human nature is essentially relational, etc.), the arguments don't read as alienating to non-Catholic audiences. Very well researched, and covers topics as broad as a look at data extraction as digital colonialism, to critiques of transhumanism, eventually summarized in a spiritual programme. Stands in stark contrast to the tone of Rationalists, although it espouses some of the same ideals. My favourite thing about it is how much it grounds the issue of AI in humanitarianism. The biggest critique of the Rationalist and EA movements are that they are biased to focus on things that are easy to measure and rationalize about, and in the process they somewhat neglect exploring more potent parts of the human condition. A basic example: EA in its purest form aims to save the most lives for the smallest cost. In it's purest form, this ignores quality of life, the happiness of yourself and your immediate social circle, your self-worth, your sense of purpose, and many things that are very much important in most peoples' lives. Ignoring these things are a mistake, and will be necessary to look at to develop AI in a way that fully benefits humanity in a multi-faced way-- not just saving lives. This article relishes in these gaps, this multi-facetedness-- every argument is intrinsically human-centered, all stemming from the axiom that human existence is intrinsically good. My first read was a skim, but I will be going over this article in further detail later, because many of its values are worth a closer look to morally guide the development of AI (obviously not ignoring the Catholic Church's ultimate goal toward evangelising, which is its ultimate bias).
 
-### M-03h [Refusal in Language Models Is Mediated by a Single Direction](https://arxiv.org/abs/2406.11717)
+### A-03h [Refusal in Language Models Is Mediated by a Single Direction](https://arxiv.org/abs/2406.11717)
 
 The first paper I sought out myself. This is a good candidate to try and reproduce results, particularly the jailbreak attack they lay out; I could try it on a different model, or models with different, newer safeguards.
 

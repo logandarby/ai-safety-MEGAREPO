@@ -24,7 +24,7 @@ from pathlib import Path
 
 READING_LIST = Path(__file__).resolve().parent.parent / "READING_LIST.md"
 GOAL_HOURS = 100
-TAG_NAMES = {"M": "mainstream", "O": "off-base"}
+TAG_NAMES = {"M": "mainstream", "O": "off-base", "A": "academic"}
 EXAMPLE = "expected e.g. 'M-30m', 'O-1.5h' or 'M-?'"
 
 HEADING = re.compile(r"^###(?!#)(.*)$")
