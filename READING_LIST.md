@@ -30,12 +30,14 @@ Most recent notes are first. Each title is a link that begins with a code: `T-XX
 ARENA Chapter 0, Minimal Training Loop, backprop, maybe replication. Update ARENA answers, apply.
 Eventually read https://coefficientgiving.org/tailwind/initiatives/
 Eventually read/replicate 3 papers (from career bot) + deep learning
+Seek out, go to some Toronto meetups
 
 ## Notes
 
-### M-5h ARENA Chapter 0: Fundamentals (no link)
+### M-8h ARENA Chapter 0: Fundamentals (no link)
 
-Completed all tensor exercises and most reading in ARENA chapter 0. Exercises are [this notebook](./001-ARENA-exercises/).
+- Completed all tensor exercises and most reading in ARENA chapter 0. Exercises are [this notebook](./001-ARENA-exercises/).
+- Completed all the backprop exercises
 
 ### M-30m 80,000h Career Bot (no link)
 
