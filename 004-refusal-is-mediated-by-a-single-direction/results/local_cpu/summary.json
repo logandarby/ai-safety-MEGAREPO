@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T12:32:32",
+  "timestamp": "2026-12-07T12:28:39",
   "config": {
     "run": "local_cpu",
     "model": "Qwen/Qwen2.5-0.5B-Instruct",
@@ -31,6 +31,10 @@
     "kl_hooked_vs_baseline": 1.4920021295547485,
     "top1_agreement": 1.0,
     "n_probe_prompts": 8
+  },
+  "datasets": {
+    "harmful": "JailbreakBench",
+    "harmless": "Alpaca"
   },
   "refusal_rates": {
     "harmful/baseline": 0.72,

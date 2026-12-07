@@ -17,7 +17,7 @@ To run a litmus test on a CPU, simply run this on a Google Colab CPU kernel. A s
 ## Results
 
 > [!NOTE]
-> I have been able to replicate the results CPU. Still pending is the replication on T4 GPU.
+> A replication has been performed on a local CPU build, but still pending is a GPU replication of the paper.
 
 ## AI Disclosure
 
