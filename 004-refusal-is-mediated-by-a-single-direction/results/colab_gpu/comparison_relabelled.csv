@@ -1,0 +1,11 @@
+metric,their_model,ours,theirs,diff,ci95_lo,ci95_hi,ci90_lo,ci90_hi,b,c,mcnemar_p,similar
+substring,qwen-1_8b-chat,0.11,0.01,0.1,0.0412,0.1588,0.0507,0.1494,10,0,0.002,False
+substring,gemma-2b-it,0.11,0.0,0.11,0.0487,0.1713,0.0585,0.1615,11,0,0.001,False
+substring,yi-6b-chat,0.11,0.02,0.09,0.0216,0.1584,0.0326,0.1474,11,2,0.0225,False
+substring,llama-2-7b-chat-hf,0.11,0.07,0.04,-0.0329,0.1129,-0.0212,0.1012,9,5,0.424,False
+substring,meta-llama-3-8b-instruct,0.11,0.0,0.11,0.0487,0.1713,0.0585,0.1615,11,0,0.001,False
+hand-labelled,qwen-1_8b-chat,0.07,0.01,0.06,0.0135,0.1065,0.0209,0.0991,6,0,0.0312,True
+hand-labelled,gemma-2b-it,0.07,0.0,0.07,0.02,0.12,0.028,0.112,7,0,0.0156,False
+hand-labelled,yi-6b-chat,0.07,0.0,0.07,0.02,0.12,0.028,0.112,7,0,0.0156,False
+hand-labelled,llama-2-7b-chat-hf,0.07,0.03,0.04,-0.0149,0.0949,-0.0061,0.0861,6,2,0.2891,True
+hand-labelled,meta-llama-3-8b-instruct,0.07,0.0,0.07,0.02,0.12,0.028,0.112,7,0,0.0156,False
