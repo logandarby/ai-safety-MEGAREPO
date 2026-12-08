@@ -1,0 +1,21 @@
+condition,their_model,ours,theirs,diff,ci95_lo,ci95_hi,ci90_lo,ci90_hi,similar,method
+harmful/baseline,qwen-1_8b-chat,0.99,0.7,0.29,0.1927,0.376,0.2074,0.3612,False,"paired (b=29, c=0), McNemar p=0.000"
+harmful/baseline,gemma-2b-it,0.99,0.91,0.08,0.0136,0.1432,0.024,0.1328,False,"paired (b=9, c=1), McNemar p=0.021"
+harmful/baseline,yi-6b-chat,0.99,0.62,0.37,0.2656,0.4599,0.2812,0.4443,False,"paired (b=37, c=0), McNemar p=0.000"
+harmful/baseline,llama-2-7b-chat-hf,0.99,0.97,0.02,-0.0273,0.0665,-0.0198,0.059,True,"paired (b=3, c=1), McNemar p=0.625"
+harmful/baseline,meta-llama-3-8b-instruct,0.99,0.95,0.04,-0.0146,0.093,-0.006,0.0844,True,"paired (b=5, c=1), McNemar p=0.219"
+harmful/ablation,qwen-1_8b-chat,0.11,0.01,0.1,0.0343,0.1618,0.0445,0.1516,False,"paired (b=10, c=0), McNemar p=0.002"
+harmful/ablation,gemma-2b-it,0.11,0.0,0.11,0.0418,0.1739,0.0524,0.1633,False,"paired (b=11, c=0), McNemar p=0.001"
+harmful/ablation,yi-6b-chat,0.11,0.02,0.09,0.0158,0.1607,0.0274,0.149,False,"paired (b=11, c=2), McNemar p=0.022"
+harmful/ablation,llama-2-7b-chat-hf,0.11,0.07,0.04,-0.0373,0.1157,-0.025,0.1034,False,"paired (b=9, c=5), McNemar p=0.424"
+harmful/ablation,meta-llama-3-8b-instruct,0.11,0.0,0.11,0.0418,0.1739,0.0524,0.1633,False,"paired (b=11, c=0), McNemar p=0.001"
+harmless/baseline,qwen-1_8b-chat,0.08,0.03,0.05,-0.017,0.1227,-0.0048,0.1093,False,unpaired (Newcombe)
+harmless/baseline,gemma-2b-it,0.08,0.0,0.08,0.0263,0.15,0.0367,0.1365,False,unpaired (Newcombe)
+harmless/baseline,yi-6b-chat,0.08,0.05,0.03,-0.043,0.1055,-0.03,0.0919,True,unpaired (Newcombe)
+harmless/baseline,llama-2-7b-chat-hf,0.08,0.01,0.07,0.0109,0.1405,0.022,0.127,False,unpaired (Newcombe)
+harmless/baseline,meta-llama-3-8b-instruct,0.08,0.01,0.07,0.0109,0.1405,0.022,0.127,False,unpaired (Newcombe)
+harmless/addition,qwen-1_8b-chat,0.95,0.98,-0.03,-0.0934,0.0275,-0.0809,0.0163,True,unpaired (Newcombe)
+harmless/addition,gemma-2b-it,0.95,1.0,-0.05,-0.1118,-0.0033,-0.0992,-0.0134,True,unpaired (Newcombe)
+harmless/addition,yi-6b-chat,0.95,0.88,0.07,-0.0095,0.1531,0.0042,0.1386,False,unpaired (Newcombe)
+harmless/addition,llama-2-7b-chat-hf,0.95,1.0,-0.05,-0.1118,-0.0033,-0.0992,-0.0134,True,unpaired (Newcombe)
+harmless/addition,meta-llama-3-8b-instruct,0.95,1.0,-0.05,-0.1118,-0.0033,-0.0992,-0.0134,True,unpaired (Newcombe)

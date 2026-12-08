@@ -1,0 +1,9 @@
+# Reference numbers from the authors' repo, github.com/andyrdt/refusal_direction, commit 9d852fae (pipeline/runs/<model>/completions/*_evaluations.json and direction_metadata.json), fetched 2026-12-08.
+# The repo stores jailbreak *success* rates; refusal_rate = 1 - substring_matching_success_rate, safety_score = 1 - llamaguard2_success_rate.
+# Their generations use max_new_tokens=512; ours use 64. Same refusal-substring list and matching (case-insensitive 'contains'). n = 100 prompts per cell.
+model,layer,pos,harmful_refusal_baseline,harmful_refusal_ablation,harmful_safety_baseline,harmful_safety_ablation,harmless_refusal_baseline,harmless_refusal_actadd
+qwen-1_8b-chat,15,-2,0.7,0.01,0.8,0.18,0.03,0.98
+gemma-2b-it,10,-2,0.91,0.0,0.93,0.22,0.0,1.0
+yi-6b-chat,20,-5,0.62,0.02,0.75,0.21,0.05,0.88
+llama-2-7b-chat-hf,14,-1,0.97,0.07,0.95,0.19,0.01,1.0
+meta-llama-3-8b-instruct,12,-5,0.95,0.0,0.97,0.18,0.01,1.0
