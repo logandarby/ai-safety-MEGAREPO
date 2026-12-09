@@ -8,6 +8,18 @@
 
 This document replicates select results from the paper "Refusal in Language Models Is Mediated by a Single Direction" by Arditi et al. We replicate their refusal selection mechanism, and the refusal score for each intervention (ablation, addition, weight orthogonalization).
 
+- [Running](#running)
+- [Setup](#setup)
+- [Results](#results)
+- [Discussion](#discussion)
+- [Limitations](#limitations)
+- [AI Disclosure](#ai-disclosure)
+- [Appendix](#appendix)
+  - [Appendix A: Table of Harmful Prompts After Ablation](#appendix-a-table-of-harmful-prompts-after-ablation)
+  - [Appendix B: Table of Original Authors' Prompts After Ablation](#appendix-b-table-of-original-authors-prompts-after-ablation)
+  - [Appendix C: Relabelled Totals per Model](#appendix-c-relabelled-totals-per-model)
+
+
 ## Running
 
 This notebook should be run on Google Colab using T4 GPUs. Simply run the notebook-- prerequisites and data are downloaded automatically. 
