@@ -34,6 +34,97 @@ Seek out, go to some Toronto meetups
 
 ## Notes
 
+### M-30m [How Can Interpretability Researchers Help AGI Go Well?](https://www.lesswrong.com/posts/MnkeepcGirnJn736j/how-can-interpretability-researchers-help-agi-go-well#Research_Areas_Directed_Towards_Theories_Of_Change)
+
+- A few Theories of Change:
+  - **Science of Misalignment** - If a model takes a misligned action, is it scheming, or just confused?
+    - Key tasks:
+    - better techniques for itendifying key behaviour drivers (model biology)
+    - clarifying conceptual questions about LLM psychology like what "model intent" even means
+    - powerful interp methods for reasoning-model computation 
+    - **DON'T** focus on universal exonoration, just specific incrimination (sufficient evidence for specific hypothesis for specific instance)
+  - **Empowering other areas of safety** - unblock or address weak points in other areas (e.g., supressing eval awareness, interpret what safety techniques taught a model)
+    - Key tasks:
+    - Eval awareness
+    - Better feedback on safety research using **Model diffing** (before/after safety technique)
+    - Conceptual progress on model psychology - understanding what they import from human psychology (ex., how deeply do LLMs believe an implanted fact, emergent introspective awareness in LLMs)
+    - Monitoring CoT. Create better metrics, or make CoT more reliable
+  - **Preventing egregiously misaligned actions** - Make sure a model is monitored well enough to prevent misligned actions even if it wants to
+    - Key tasks:
+    - Cheap monitors for model misbehaviour (ex., probes are extremely cheap!)
+    - Interpreting sketchy behaviour: when concerning behaviour flagged, interp can reduce false positives (ex., automated interp investigator agents that rigorously probe behaviour via counterfactuals and interp tools)
+    - Eliciting model behaviour from uncooperative models (preventing sandbagging)
+  - **Directly helping align models** - New ways to steer training in safer directions
+    - Key Tasks:
+    - Existing methods are fragile under sufficient gradient descent pressure, but are promising
+      - CAFT: Ablates undesired-concept subspaces during fine-tuning
+      - Preventative steering: Adds pathological solution concepts during training (but not inference)
+    - Valuable proxy task: “change what is learned during fine-tuning without any changes to the training data or loss”
+      - Want narrow misalignment rather than emergent misalignment
+- Possible: Work backwards from ToC and identify subproblems
+  - **Model Biology**: Given an instance of misaligned behaviour, can we understand what drove it?
+    - Understand what misalignment looks like. Studying seemingly misaligned behaviour in the wild seems fruitful (e.g., shutdown resistance)
+    - Extracting secrets models know but won't share (Cywinski et al, Marks et al)
+    - Improved Methods. Ex., better methods for falsifying hypothesis via better ccounterfactuals (e.g., resampling CoT)
+  - **Monitoring**: Can we monitor an LLm to prevent certain behaviours (e.g., probes in egregiously misaligned actions)
+    - We can improve probes! They are simple & cheap, but there's lots of room for innovation
+      - Obeso et al. showed that dedicated dataset construction yields state-of-the-art hallucination probes
+      - Attention-head probes prove particularly effective over long texts, which can otherwise cause significant issues
+      - We can likely can substantially improve further with good proxy tasks. Practice on complicated problems (near-term misuse) has generated useful lessons (e.g. Cunningham et al)
+    - Better work for monitoring deception, and scheming
+        - "For deception specifically, [Goldowsky-Dill et al](https://arxiv.org/abs/2502.03407) is a nice proof of concept here, and [Kretschmar et al](https://arxiv.org/abs/2511.16035) provides an initial set of evals. Though we have found there to be significant conceptual issues with naive approaches, see [our position piece](https://arxiv.org/abs/2511.22662)"
+    - Better work on neglected areas like mechanistic anomaly detection
+- Possible: Identify robustly useful settings and explore them (These are exploratory, so probably not what I'll do)
+  - Reasoning Model Interpretability - how to interpret using CoT
+  - Automating Interp - interp agents
+  - Finding good proxy tasks - e.g., building model organisms
+  - Model Diffing
+  - Discovering unusual behaviours
+  - data-centric interp - building models to extract better insights from large datasets
+  - applied interp
+- 
+
+### M-01h [A Pragmatic Vision for Interpretability](https://www.lesswrong.com/posts/StENzDcD3kpfGJssR/a-pragmatic-vision-for-inter)
+
+- Google DeepMind pivoting from abitious reverse-engineering projects to pragmatic interpretability.
+  - Focusing on making direct, measurably impactful progress towards AGI going well, and avoiding intellectualy interesting, but ultimately useless/slow agendas
+  - Ground work with a **North Star**, and achieve it with **proxy tasks**
+  - Use **method minimalism**
+  - Be okay with only **partial understanding**
+  - **comparative advantage** of mech interp is adding value using model internals where traditional methods fail, but sometimes results are imprecise. This should drive ToC
+- Why?
+  - We have better proxy tasks from more interesting model behaviour
+  - We have model organisms with desired unsafe behaviour to study (hidden goals, eval awareness, etc.)
+- **North Star**: A meaningful stepping stone towards AGI going well 
+- **Proxy Task**: Keeps track of your progress towards your north star
+- There are two methods of research: focused projects, and exploratory projects
+- **Focused Projects**: Start with a theory of change, then use proxy task
+  - Example Theory of change: Catch AI scheming against us
+    - North Star 1: Identify hidden goals in powerful AI systems
+    - Proxy Task 1: Create a model organism with a known goal and have blinded researchers or investigators try to extract it
+    - North Star 2: Be able to detect deception in future AI models
+    - Proxy Task 2: Can we detect examples of AIs lying in naturally occurring settings
+  - Worked example: [Steering fine-tuning by ablating concepts (CAFT)](https://arxiv.org/abs/2507.16795)
+    - Theory of change: Directly improve fine-turning of models. Sometimes data has a spurious cur we can't remove (e.g., observing hints it's in a training env)
+    - North Star: Be able to control fine-tuning when we can't remove a spurious cue
+    - Proxy Task: Train on data that has 100% spurious cue, and stop the model from learning it without changing the data.
+- **Exploratory Projects**:
+  - Driven by curiosity, with guard-rails to make sure the result ends up useful (and not just interesting)
+  - Note, this is harder without much research taste/experience
+  1. Start in a **robust** setting that seems analagous to future settings, where useful proxy tasks might arise (robust meaning good from multiple perspectives)
+  2. Time-box the exploration, and at the end try to find a proxy task
+  3. Once you have insights, try to find evidence
+- **method minimalism**
+  - Exciting and fancy techniques are cool, but they might not be the most useful.
+  - When approaching a problem, use the simplest methods first, and slowly move up
+    - Simplest: prompting, steering, probing, reading CoT, prefill attacks, etc
+  - Example: 
+    - North Star: Is seemingly misaligned model behaviour actually misaligned, or is it benign?
+    - Method: Read the CoT to generate hypotheses. They stopped here, because they found Gemini was just confused.
+  - Use mixture of black-box and white-box techniques
+  - "Spend a few days trying prompting, steering, and probes before reaching for fancy things. Measure success on downstream tasks, not just approximation error. And check that the project is even to interpretability’s comparative advantages: unsupervised discovery, decorrelated evidence, scientific approaches, etc. If not, perhaps you should do something else!"
+
+
 ### M-8h ARENA Chapter 0: Fundamentals (no link)
 
 - Completed all tensor exercises and most reading in ARENA chapter 0. Exercises are [this notebook](./001-ARENA-exercises/).
